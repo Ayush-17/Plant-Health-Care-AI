@@ -1,0 +1,19 @@
+test
+train
+valid
+.env
+Untitled.ipynb
+Untitled1.ipynb
+*.h5
+*.keras
+
+# Model files
+*.h5
+*.keras
+training_hist*.json
+
+# Virtual environment and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
